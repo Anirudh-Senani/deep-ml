@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T04:48:02.681Z",
+  "generated_at": "2026-11-23T05:14:49.029Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -459,6 +459,19 @@
       "last_pushed_at": "2026-11-20T04:48:01.683Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1755": {
+      "kind": "problem",
+      "id": "1755",
+      "title": "Optimal Policy from a Loss Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1755",
+      "path": "problems/1755-optimal-policy-from-a-loss-matrix",
+      "first_solved_at": "2026-11-23T05:14:47.869Z",
+      "last_pushed_at": "2026-11-23T05:14:47.869Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
