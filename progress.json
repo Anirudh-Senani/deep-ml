@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:36:15.154Z",
+  "generated_at": "2026-11-30T15:38:41.448Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -524,6 +524,19 @@
       "last_pushed_at": "2026-11-28T20:36:14.519Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:2655": {
+      "kind": "problem",
+      "id": "2655",
+      "title": "The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2655",
+      "path": "problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term",
+      "first_solved_at": "2026-11-30T15:38:40.350Z",
+      "last_pushed_at": "2026-11-30T15:38:40.350Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
