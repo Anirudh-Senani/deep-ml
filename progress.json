@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:09:36.294Z",
+  "generated_at": "2026-12-02T07:24:39.330Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -563,6 +563,17 @@
       "last_pushed_at": "2026-12-02T06:09:34.808Z",
       "language": "python",
       "lines": 53
+    },
+    "math:89": {
+      "kind": "math",
+      "id": "89",
+      "title": "Credible Intervals vs Confidence Intervals",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/89",
+      "path": "math/0089-credible-intervals-vs-confidence-intervals",
+      "first_solved_at": "2026-12-02T07:24:38.210Z",
+      "last_pushed_at": "2026-12-02T07:24:38.210Z"
     }
   }
 }
