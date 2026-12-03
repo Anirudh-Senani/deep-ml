@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:24:39.330Z",
+  "generated_at": "2026-12-03T21:05:30.477Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -574,6 +574,17 @@
       "path": "math/0089-credible-intervals-vs-confidence-intervals",
       "first_solved_at": "2026-12-02T07:24:38.210Z",
       "last_pushed_at": "2026-12-02T07:24:38.210Z"
+    },
+    "math:681": {
+      "kind": "math",
+      "id": "681",
+      "title": "Communication Cost of Sharding Along an Axis",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/681",
+      "path": "math/0681-communication-cost-of-sharding-along-an-axis",
+      "first_solved_at": "2026-12-03T21:05:29.420Z",
+      "last_pushed_at": "2026-12-03T21:05:29.420Z"
     }
   }
 }
