@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 33 problems · 1 labs · 13 math · 1 intuition
+**49** solved · 34 problems · 1 labs · 13 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Order-n Polynomial Basis for Value Prediction](https://www.deep-ml.com/problems/1690) | medium | 2026-11-16 | [solution](problems/1690-order-n-polynomial-basis-for-value-prediction) |
 | [Poisson Deviance and Overdispersion](https://www.deep-ml.com/problems/1367) | medium | 2026-09-29 | [solution](problems/1367-poisson-deviance-and-overdispersion) |
 | [Pooled Mean and Pooled Standard Deviation from Summary Stats](https://www.deep-ml.com/problems/1244) | medium | 2026-11-15 | [solution](problems/1244-pooled-mean-and-pooled-standard-deviation-from-summary-stats) |
+| [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
 | [Floor-Division and Modulo Folding for Index Math](https://www.deep-ml.com/problems/1513) | hard | 2026-11-14 | [solution](problems/1513-floor-division-and-modulo-folding-for-index-math) |
 | [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-26 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
