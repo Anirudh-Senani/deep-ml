@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 34 problems · 2 labs · 13 math · 6 intuition
+**56** solved · 34 problems · 2 labs · 13 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-06 | [solution](intuition/average-speed-average-speed) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-06 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-06 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 
