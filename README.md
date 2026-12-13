@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 34 problems · 2 labs · 13 math · 12 intuition
+**62** solved · 34 problems · 2 labs · 13 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-13 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-13 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-13 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-13 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-06 | [solution](intuition/who-did-better-who-did-better) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
