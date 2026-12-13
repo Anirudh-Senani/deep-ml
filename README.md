@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 34 problems · 2 labs · 13 math · 18 intuition
+**68** solved · 34 problems · 2 labs · 13 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -89,6 +89,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-13 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-13 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-13 | [solution](intuition/shared-interests-shared-interests) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-13 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-13 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-13 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
