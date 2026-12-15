@@ -63,7 +63,7 @@ def optimizer_step(param, grad, state, lr):
     new_param = None  # Replace with your update rule
     if param.ndim < 2:
         if not state:
-            state = {"step":0, "m":np.zeros_like(param), "v":np.zeros_like(param), "betas":[0.9, 0.95], "eps":1e-10, "weight_decay":0}
+            state = {"step":0, "m":np.zeros_like(param), "v":np.zeros_like(param), "betas":[0.9, 0.95], "eps":1e-10, "weight_decay":0.1, "lr":3e-4}
 
         state["step"] += 1
         m, v, update = adam_update(grad, state["m"], state["v"], state["step"], state["betas"], state["eps"])
@@ -72,7 +72,7 @@ def optimizer_step(param, grad, state, lr):
         state["v"] = v
     else:
         if not state:
-            state = {"step":0, "momentum":np.zeros_like(param), "beta":0.95, "weight_decay":0}
+            state = {"step":0, "momentum":np.zeros_like(param), "beta":0.95, "weight_decay":0.1, "lr":0.02}
 
         state["step"] += 1
         momentum, update = muon_step(grad, state["momentum"], state["beta"])
