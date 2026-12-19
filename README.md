@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 36 problems · 3 labs · 14 math · 19 intuition
+**73** solved · 36 problems · 3 labs · 15 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -73,6 +73,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-23 | [solution](math/0013-solving-linear-systems) |
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-10-27 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-10-21 | [solution](math/0230-why-scale-by-sqrt-d-k) |
+| [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |
 | [MAML as Empirical Bayes with an Implicit Gaussian Prior](https://www.deep-ml.com/math-problems/516) | hard | 2026-12-15 | [solution](math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-23 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
