@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**80** solved · 38 problems · 4 labs · 16 math · 22 intuition
+**81** solved · 38 problems · 4 labs · 16 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -88,6 +88,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-06 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-20 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-06 | [solution](intuition/average-growth-average-growth) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-06 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-06 | [solution](intuition/average-speed-average-speed) |
